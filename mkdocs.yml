@@ -1,0 +1,8 @@
+site_name: 魏胤承的文档站点
+theme:
+  name: mkdocs
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 使用指南: guide.md
+  - API 文档: api.md
